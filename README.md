@@ -1,10 +1,10 @@
 <!-- ═══════════════════════  HEADER  ═══════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Harshit%20Kumar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=MERN%20Stack%20%7C%20Backend%20%7C%20Problem%20Solver&descSize=20&descAlignY=58" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Harshit%20Kumar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20AI%20Engineer%20%7C%20Backend%20%7C%20Problem%20Solver&descSize=20&descAlignY=58" width="100%" alt="Header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Harshit+%F0%9F%91%8B;MERN+Stack+Developer;Backend+Developer+%26+Problem+Solver;Building+scalable+apps+and+AI-powered+projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Harshit+%F0%9F%91%8B;Full+Stack+AI+Engineer;Backend+Developer+%26+Problem+Solver;Building+scalable+apps+and+AI-powered+projects" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,7 +21,7 @@
 
 ## 👋 About Me
 
-I'm a **Computer Science student and software developer** passionate about building scalable applications, solving complex problems and exploring innovative technologies.
+I'm a **Computer Science student and Full Stack AI Engineer** passionate about building scalable applications, solving complex problems and exploring innovative technologies.
 
 | | |
 |---|---|
@@ -126,7 +126,7 @@ I'm a **Computer Science student and software developer** passionate about build
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshit1224556&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
+  <img src="https://ghchart.rshah.org/7AA2F7/Harshit1224556" width="100%" alt="GitHub Contribution Graph"/>
 </p>
 
 ## 🧠 LeetCode
