@@ -112,16 +112,7 @@ I'm a **Computer Science student and Full Stack AI Engineer** passionate about b
 
 ---
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harshit1224556&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshit1224556&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Harshit1224556&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak"/>
-</p>
 
 ## 📈 Contribution Graph
 
