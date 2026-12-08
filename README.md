@@ -63,13 +63,7 @@ I'm a **Computer Science student and Full Stack AI Engineer** passionate about b
 
 ## 📊 GitHub Stats
 
-<div align="center">
 
-<img src="https://raw.githubusercontent.com/Harshit1224556/Harshit1224556/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="48%" alt="Profile Details"/>
-<img src="https://raw.githubusercontent.com/Harshit1224556/Harshit1224556/main/profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="GitHub Stats"/>
-
-<img src="https://raw.githubusercontent.com/Harshit1224556/Harshit1224556/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" alt="Most Commit Language"/>
-<img src="https://raw.githubusercontent.com/Harshit1224556/Harshit1224556/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Repos per Language"/>
 
 <br/><br/>
 
