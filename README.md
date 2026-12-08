@@ -98,9 +98,7 @@ I'm a **Computer Science student and Full Stack AI Engineer** passionate about b
 - 🤖 Built and contributed to multiple full-stack and AI-powered projects
 - 🌐 Developed **5+ business websites**
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Harshit1224556&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies"/>
-</div>
+
 
 ---
 
