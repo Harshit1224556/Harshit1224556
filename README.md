@@ -65,10 +65,13 @@ I'm a **Computer Science student and Full Stack AI Engineer** passionate about b
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Harshit1224556&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshit1224556&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+<img src="https://raw.githubusercontent.com/Harshit1224556/Harshit1224556/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="48%" alt="Profile Details"/>
+<img src="https://raw.githubusercontent.com/Harshit1224556/Harshit1224556/main/profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="GitHub Stats"/>
 
-<br/>
+<img src="https://raw.githubusercontent.com/Harshit1224556/Harshit1224556/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" alt="Most Commit Language"/>
+<img src="https://raw.githubusercontent.com/Harshit1224556/Harshit1224556/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Repos per Language"/>
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Harshit1224556&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak"/>
 
@@ -86,11 +89,11 @@ I'm a **Computer Science student and Full Stack AI Engineer** passionate about b
   </picture>
 </div>
 
-## 📈 Activity Graph
+## 📈 Contribution Graph
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshit1224556&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117&color=7AA2F7&line=BB9AF7&point=FFFFFF" width="100%" alt="Activity Graph"/>
-</div>
+<p align="center">
+  <img src="https://ghchart.rshah.org/7AA2F7/Harshit1224556" width="100%" alt="GitHub Contribution Graph"/>
+</p>
 
 ---
 
