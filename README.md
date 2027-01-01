@@ -24,7 +24,7 @@
 
 ---
 
-## 👋 About Me
+## 👋 About Myself
 
 I'm a **Computer Science student and Full Stack AI Engineer** passionate about building scalable applications, solving complex problems and exploring innovative technologies.
 
